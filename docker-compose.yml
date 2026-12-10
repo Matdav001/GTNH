@@ -17,15 +17,15 @@ services:
       EULA: "TRUE"
       TYPE: CUSTOM
       ONLINE_MODE: false
-      GENERIC_PACK: /server-files/gtnh-2.8.4.zip
+      GENERIC_PACK: /server-files/gtnh-2.9.2.zip
       # if this isn't true, then the container tries to update the modpack every run
       SKIP_GENERIC_PACK_UPDATE_CHECK: "true"
       # To update the pack enable this:
       # FORCE_GENERIC_PACK_UPDATE: "true"
       # Use during update process for manual intervention:
       # SETUP_ONLY: true
-      # Disable Whitelist
-      ENABLE_WHITELIST: false
+      # Enable Whitelist
+      ENABLE_WHITELIST: true
       CUSTOM_SERVER: "lwjgl3ify-forgePatches.jar"
       INIT_MEMORY: "8G" # Set initial heap
       MAX_MEMORY: "22G" # Set max heap
