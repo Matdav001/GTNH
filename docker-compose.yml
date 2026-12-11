@@ -26,6 +26,7 @@ services:
       # SETUP_ONLY: true
       # Enable Whitelist
       ENABLE_WHITELIST: true
+      SEED: "-919585340401849973"
       CUSTOM_SERVER: "lwjgl3ify-forgePatches.jar"
       INIT_MEMORY: "8G" # Set initial heap
       MAX_MEMORY: "22G" # Set max heap
